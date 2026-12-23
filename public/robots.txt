@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://knmusic-apk.github.io/Wen-xoyo/sitemap.xml
