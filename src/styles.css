@@ -364,10 +364,23 @@ h3 {
   }
 }
 
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Menu di động: panel dưới header, không vượt màn hình, đóng bằng Escape. */
 @media (max-width: 859px) {
   .site-nav.is-open {
     display: block;
+    animation: menu-in 180ms var(--ease) both;
+    transform-origin: top center;
     position: absolute;
     top: 100%;
     left: 0;
@@ -483,6 +496,18 @@ h3 {
 
 .hero-shot {
   margin-top: clamp(48px, 7vw, 80px);
+  animation: hero-in 480ms var(--ease) 80ms both;
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* ==========================================================================
@@ -1003,6 +1028,10 @@ h3 {
   transform: rotate(45deg);
 }
 
+.faq-item[open] p {
+  animation: fade-in 200ms var(--ease) both;
+}
+
 .faq-item p {
   max-width: 68ch;
   padding: 0 0 20px;
@@ -1113,18 +1142,15 @@ h3 {
 }
 
 /* ==========================================================================
-   Reduced motion: chỉ còn các chuyển màu ngắn; không có vòng lặp hay hiệu ứng vào trang.
+   Reduced motion: bỏ di chuyển, giữ fade và chuyển màu. Không có vòng lặp nào.
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .hero-shot,
+  .site-nav.is-open {
+    animation-name: fade-in;
   }
 }
