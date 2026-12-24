@@ -10,8 +10,8 @@ export interface Feature {
   id: FeatureId;
   title: string;
   body: string;
-  /** lg: ô lớn 2×2, wide: rộng 2 cột, sm: 1 cột */
-  size: 'lg' | 'wide' | 'sm';
+  /** lg: hàng đầu rộng cả hai cột, sm: một ô trong lưới hai cột */
+  size: 'lg' | 'sm';
 }
 
 export const FEATURES: Feature[] = [
@@ -37,13 +37,13 @@ export const FEATURES: Feature[] = [
     id: 'controls',
     title: 'Bố cục điều khiển cảm ứng',
     body: 'Tạo bố cục nút ảo mới, có thể bắt đầu từ một mẫu cảm ứng. Có thể nhập bố cục có sẵn và chia sẻ bố cục của bạn.',
-    size: 'wide',
+    size: 'sm',
   },
   {
     id: 'mods',
     title: 'Mod, modpack và shader từ Modrinth',
     body: 'Tìm mod, modpack, gói tài nguyên, shader hoặc thế giới ngay trong launcher. Lọc theo phiên bản game và trình khởi chạy mod.',
-    size: 'wide',
+    size: 'sm',
   },
   {
     id: 'skin',
@@ -73,28 +73,28 @@ export const SHOWCASE: ShowcaseItem[] = [
     label: 'Phiên bản',
     src: 'screens/versions.webp',
     alt: 'Trang Trò chơi của XOYO Launcher, các phiên bản Minecraft được gom theo dòng 26.4, 26.3, 26.2, 1.21, 1.20 và các dòng khác.',
-    caption: 'Trang Trò chơi: phiên bản được gom theo dòng, bấm vào thẻ để xem chi tiết.',
+    caption: 'Trang Trò chơi: phiên bản được gom theo dòng, bấm vào thẻ để xem chi tiết',
   },
   {
     id: 'mods',
     label: 'Mod',
     src: 'screens/mods.webp',
     alt: 'Trang Tải xuống Mod của XOYO Launcher, nguồn Modrinth, lọc theo phiên bản 26.3 Fabric, hiển thị Fabric API, Sodium và Iris Shaders.',
-    caption: 'Trang Mod: tìm từ Modrinth, lọc theo phiên bản game và trình khởi chạy.',
+    caption: 'Trang Mod: tìm từ Modrinth, lọc theo phiên bản game và trình khởi chạy',
   },
   {
     id: 'renderer',
     label: 'Renderer',
     src: 'screens/renderer.webp',
     alt: 'Trang Cài đặt Renderer của XOYO Launcher, renderer chung là MobileGlues (OpenGL 4.0, 1.17 trở lên).',
-    caption: 'Trang Renderer: chọn renderer chung và các lớp tương thích.',
+    caption: 'Trang Renderer: chọn renderer chung và các lớp tương thích',
   },
   {
     id: 'controls',
     label: 'Điều khiển',
     src: 'screens/controls.webp',
     alt: 'Trang Quản lý điều khiển của XOYO Launcher, xem trước một bố cục nút ảo trên màn hình ngang.',
-    caption: 'Trang Quản lý điều khiển: xem trước bố cục nút ảo, sửa hoặc chia sẻ.',
+    caption: 'Trang Quản lý điều khiển: xem trước bố cục nút ảo, sửa hoặc chia sẻ',
   },
 ];
 

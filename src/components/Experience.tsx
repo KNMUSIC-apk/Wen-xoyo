@@ -40,7 +40,6 @@ export function Experience() {
       <div className="container">
         <SectionHead
           id="trai-nghiem-title"
-          eyebrow="TRẢI NGHIỆM"
           title="Xem bên trong launcher"
           lead="Ảnh chụp thật từ thiết bị Android. Dùng phím mũi tên để chuyển giữa các khu vực."
         />

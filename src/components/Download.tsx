@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AlertTriangle, Check, Copy, Download as DownloadIcon, RotateCw } from 'lucide-react';
-import { LINKS } from '../config';
+import { DIRECT_APK, LINKS } from '../config';
 import {
   ARCH_LABEL,
   formatDate,
@@ -23,7 +23,6 @@ export function Download({ state, retry }: DownloadProps) {
       <div className="container">
         <SectionHead
           id="tai-xuong-title"
-          eyebrow="TẢI XUỐNG"
           title="Tải APK từ GitHub Releases"
           lead="Thông tin phiên bản được lấy trực tiếp từ GitHub khi trang mở. Nút tải mở file trên GitHub; website không lưu hay phát lại APK."
         />
@@ -35,6 +34,8 @@ export function Download({ state, retry }: DownloadProps) {
             <p className="download-empty">Chưa có file APK nào trong Releases. Bạn có thể kiểm tra trang Releases để xem lại sau.</p>
           )}
           {state.status === 'ready' && <ReleaseBody release={state.release} />}
+
+          <DirectApk />
 
           <div className="download-footer">
             <a className="btn btn-ghost btn-sm" href={LINKS.releases} target="_blank" rel="noopener noreferrer">
@@ -53,6 +54,20 @@ export function Download({ state, retry }: DownloadProps) {
         </div>
       </div>
     </section>
+  );
+}
+
+function DirectApk() {
+  return (
+    <div className="direct-apk">
+      <p className="release-label">Liên kết trực tiếp</p>
+      <p className="apk-name">{DIRECT_APK.name}</p>
+      <p className="apk-meta">Bản debug {DIRECT_APK.release} · arm64-v8a. Có thể chứa lỗi, chỉ nên dùng để thử nghiệm.</p>
+      <a className="btn btn-primary btn-sm" href={DIRECT_APK.url} rel="noopener noreferrer">
+        <DownloadIcon size={18} aria-hidden="true" />
+        Tải APK
+      </a>
+    </div>
   );
 }
 

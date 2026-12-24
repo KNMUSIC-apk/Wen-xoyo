@@ -1,11 +1,16 @@
-/** Logo XOYO: chữ X hai nét trên nền mực. Tự vẽ, không dùng ảnh của launcher khác. */
+import { publicPath } from '../config';
+
+/** Logo XOYO (ảnh logo.png trong thư mục public). Trang trí, nên alt rỗng. */
 export function LogoMark({ size = 32 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-      <rect x="1" y="1" width="30" height="30" rx="9" fill="#0d1219" stroke="rgba(244,247,251,0.16)" />
-      <path d="M10 10 L22 22 M22 10 L10 22" stroke="#69eac2" strokeWidth="3.2" strokeLinecap="round" />
-      <circle cx="24.5" cy="7.5" r="2" fill="#9585ff" />
-    </svg>
+    <img
+      src={publicPath('logo.png')}
+      width={size}
+      height={size}
+      alt=""
+      aria-hidden="true"
+      decoding="async"
+    />
   );
 }
 

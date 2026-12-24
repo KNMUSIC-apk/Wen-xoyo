@@ -10,7 +10,7 @@ export function Footer() {
             <LogoMark size={28} />
             <span>XOYO Launcher</span>
           </a>
-          <p className="muted">Phiên bản chỉnh sửa không chính thức của ZalithLauncher2.</p>
+          <p className="muted">Bản chỉnh sửa không chính thức của ZalithLauncher2</p>
         </div>
 
         <nav className="footer-links" aria-label="Liên kết dự án">
@@ -44,7 +44,7 @@ export function Footer() {
             Minecraft là thương hiệu của chủ sở hữu tương ứng. XOYO Launcher không phải sản phẩm chính thức và không được
             Mojang/Microsoft xác nhận hoặc tài trợ.
           </p>
-          <p className="muted">© 2026 XOYO Launcher.</p>
+          <p className="muted">© 2026 XOYO Launcher</p>
         </div>
       </div>
     </footer>

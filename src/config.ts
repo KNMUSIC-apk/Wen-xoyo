@@ -24,6 +24,16 @@ export const LINKS = {
   notice: `${repoBase}/blob/HEAD/NOTICE.md`,
 } as const;
 
+/**
+ * APK trực tiếp dùng khi không đọc được danh sách Releases từ GitHub API.
+ * Đây là bản debug: liên kết tới file trên GitHub, website không lưu hay phát lại APK.
+ */
+export const DIRECT_APK = {
+  url: 'https://github.com/KNMUSIC-apk/Xoyo-launcher-android/releases/download/debug-329-b35a0d7/XoyoLauncher-Debug-0.1.0-arm64-v8a.apk',
+  name: 'XoyoLauncher-Debug-0.1.0-arm64-v8a.apk',
+  release: 'debug-329-b35a0d7',
+} as const;
+
 export const RELEASES_API_URL = `https://api.github.com/repos/${RELEASE_SOURCE.owner}/${RELEASE_SOURCE.repo}/releases?per_page=30`;
 
 /** Đường dẫn file trong thư mục public, đã cộng base path. */
